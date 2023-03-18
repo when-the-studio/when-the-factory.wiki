@@ -17,7 +17,7 @@ enum Types {
     TYPE_2,
     TYPE_3,
 
-    NUM_TYPES,
+    TYPE_NUM,
 };
 
 /* "Usual" variables in snake_case */
@@ -68,6 +68,8 @@ for (int i = 0; i < 100; ++i) {
     }
 } 
 ```
+#### Max line length
+The maximal length for a line of code should be 100 characters.
 
 #### Include order
 Header files includes are always grouped by categories, these categories being 
