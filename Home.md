@@ -4,7 +4,7 @@ Welcome to the when-the-factory wiki!
 
 Main Pages:
 
-## **Code Convetions**
+## Code Conventions
 
 (Open to discuss)
 ### Variables
