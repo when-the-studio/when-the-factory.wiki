@@ -73,17 +73,18 @@ for (int i = 0; i < 100; ++i) {
 ```
 
 #### Keywords `switch`/`case`
-The `case` keyword should be aligned with `switch` statement to avoid extra indentation. Also the `break` keyword is also aligned with the other keywords.
+The `case` keywords are on the same level as `switch` keywords and the `break`s are aligned with the code inside the corresponding `case`. An exception being one-liner `case` statements.
 
 For example:
 ```C
-switch(x) {
+switch (x) {
 case 1:
     /* code */
-break;
+    break;
 case 2:
     /* code */
-break;
+    break;
+case 3: /* one-liner code*/ break;
 }
 ```
 
