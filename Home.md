@@ -71,6 +71,22 @@ for (int i = 0; i < 100; ++i) {
     }
 } 
 ```
+
+#### Keywords `switch`/`case`
+The `case` keyword should be aligned with `switch` statement to avoid extra indentation. Also the `break` keyword is also aligned with the other keywords.
+
+For example:
+```C
+switch(x) {
+case 1:
+    /* code */
+break;
+case 2:
+    /* code */
+break;
+}
+```
+
 #### Max line length
 The maximal length for a line of code should be 100 characters.
 
