@@ -32,6 +32,9 @@ struct CustomType {
 };
 typedef struct CustomType CustomType;
 ```
+
+For `enums` the name of the counter if there is one should be `ENUM_NAME_NUM`.
+
 #### Conventions about global variables
 Usually we define these variables in a relevant source file and refer to them with the `extern` keyword in the corresponding header file.
 
