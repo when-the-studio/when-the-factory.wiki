@@ -73,7 +73,7 @@ for (int i = 0; i < 100; ++i) {
 ```
 
 #### Keywords `switch`/`case`
-The `case` keywords are on the same level as `switch` keywords and the `break`s are aligned with the code inside the corresponding `case`. An exception being one-liner `case` statements.
+The `case` keywords are on the same level as `switch` keywords and the `break`s are aligned with the code inside the corresponding `case`. An exception being one-liner `case`s.
 
 For example:
 ```C
