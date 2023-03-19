@@ -13,11 +13,11 @@ Welcome to the when-the-factory wiki!
 #define NICE_CONSTANT
 /*This is the style used for enums, skip line if there is a member counter */
 enum Types {
-    TYPE_1,
-    TYPE_2,
-    TYPE_3,
+   TYPE_1,
+   TYPE_2,
+   TYPE_3,
 
-    TYPE_NUM,
+   TYPE_NUM,
 };
 
 /* "Usual" variables in snake_case */
@@ -28,7 +28,7 @@ SomeType g_global_variable;
 
 /* Custom structs and enums are in PascalCase */
 struct CustomType {
-    int x, y;
+   int x, y;
 };
 typedef struct CustomType CustomType;
 ```
@@ -59,32 +59,34 @@ int *gg;
 ```
 
 #### Code indentation
-Tabs are used for indentation in every file.
+Tabs are used for indentation in every file.<br>
+The tab size is set at 3 spaces for the code.
 
 #### Brackets and spaces
 Opening brackets are on the same line as what they are inked to.
 Spaces are often left before parentheses and brackets.
 ```C
 for (int i = 0; i < 100; ++i) {
-    while (i < value) {
-        /* Code */
-    }
+   while (i < value) {
+      /* Code */
+   }
 } 
 ```
 
 #### Keywords `switch`/`case`
-The `case` keywords are on the same level as `switch` keywords and the `break`s are aligned with the code inside the corresponding `case`. An exception being one-liner `case`s.
+The `case` keywords are one lever deeper in indentation than the `switch` keyword they are linked to. The `break` keywords are aligned with the `case`s to avoid forgetting one, an exception being some one-liners `case`s
+
 
 For example:
 ```C
 switch (x) {
-case 1:
-    /* code */
-    break;
-case 2:
-    /* code */
-    break;
-case 3: /* one-liner code*/ break;
+   case 1:
+      /* code */
+   break;
+   case 2:
+      /* code */
+   break;
+   case 3: /* one-liner code*/ break;
 }
 ```
 
