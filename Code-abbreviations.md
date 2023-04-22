@@ -1,10 +1,15 @@
 # Code Abbreviations
-Some abbreviations used in the code
+Some abbreviations used in the code.
 
 ## Abbreviations for variables
-Propositions:
-- `eid` for `EntityId`
-- `ent` for `Entity` 
-- `cam` for `camera`
-- `tc` for `TileCoords`
-- `wc` for `WindowCoords`
+### Entities
+- `Ent` (type) and `ent` for an entity.
+- `EntId` (tye) and `eid` for an entity id`.
+### Coordinates
+- `tc` for `TileCoords` varibles.
+- `wc` for `WindowCoords` variables.
+### Widgets
+- `Wg` for a widget.
+
+### General
+- `src` and `dst` when the code has a concept of source and destimation variables.

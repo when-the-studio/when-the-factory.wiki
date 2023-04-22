@@ -2,13 +2,15 @@
 
 Welcome to the when-the-factory wiki!
 
+## Main Pages
+[Code Abbreviations](Code-abbreviations.md)
 ## Code Conventions
 
 (Open to discuss)
 ### Variables
 #### Case
 ```C
-/* Constants in SCREAMING_SNAKE_CASE 
+/* Constants in SCREAMING_SNAKE_CASE
  * as well as enum members */
 #define NICE_CONSTANT
 /*This is the style used for enums, skip line if there is a member counter */
@@ -70,7 +72,7 @@ for (int i = 0; i < 100; ++i) {
    while (i < value) {
       /* Code */
    }
-} 
+}
 ```
 
 #### Keywords `switch`/`case`
@@ -94,7 +96,7 @@ switch (x) {
 The maximal length for a line of code should be 100 characters.
 
 #### Include order
-Header files includes are always grouped by categories, these categories being 
+Header files includes are always grouped by categories, these categories being
 - Standard headers
 - Third-party headers
 - Local headers
