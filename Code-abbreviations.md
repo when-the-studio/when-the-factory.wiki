@@ -4,7 +4,7 @@ Some abbreviations used in the code.
 ## Abbreviations for variables
 ### Entities
 - `Ent` (type) and `ent` for an entity.
-- `EntId` (tye) and `eid` for an entity id`.
+- `EntId` (type) and `eid` for an entity id`.
 ### Coordinates
 - `tc` for `TileCoords` varibles.
 - `wc` for `WindowCoords` variables.
@@ -12,4 +12,4 @@ Some abbreviations used in the code.
 - `Wg` for a widget.
 
 ### General
-- `src` and `dst` when the code has a concept of source and destimation variables.
+- `src` and `dst` when the code has a concept of source and destination variables.
