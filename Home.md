@@ -3,8 +3,11 @@
 Welcome to the when-the-factory wiki!
 
 ## Main Pages
-[Code Abbreviations](https://github.com/when-the-studio/when-the-factory/wiki/Code-abbreviations)
-[Game Controls](https://github.com/when-the-studio/when-the-factory/wiki/Controls)
+[![](./images/Abbrev.png)](https://github.com/when-the-studio/when-the-factory/wiki/Code-abbreviations)
+![](./images/Keyboard.png)
+
+- [Code Abbreviations](https://github.com/when-the-studio/when-the-factory/wiki/Code-abbreviations)
+- [Game Controls](https://github.com/when-the-studio/when-the-factory/wiki/Controls)
 ## Code Conventions
 
 (Open to discuss)
