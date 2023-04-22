@@ -3,7 +3,8 @@
 Welcome to the when-the-factory wiki!
 
 ## Main Pages
-[Code Abbreviations](Code-abbreviations.md)
+[Code Abbreviations](https://github.com/when-the-studio/when-the-factory/wiki/Code-abbreviations)
+[Game Controls](https://github.com/when-the-studio/when-the-factory/wiki/Controls)
 ## Code Conventions
 
 (Open to discuss)
@@ -19,7 +20,7 @@ enum Types {
    TYPE_2,
    TYPE_3,
 
-   TYPE_NUM,
+   TYPES_NUM,
 };
 
 /* "Usual" variables in snake_case */
